@@ -1,0 +1,2 @@
+ID,Name,Type,Role,State,Values,Secret,Use,Cases,Status
+DATA-001,Active customer,user,customer,active,email=qa-customer@example.com; name=Sara Ahmed,TEST_CUSTOMER_PASSWORD,Shared,TC-EXAMPLE-001,Ready
